@@ -32,4 +32,3 @@ Clientes exibem falha de RPC de forma compreensível quando servidor não está 
 - Executar testes automatizados.
 - Executar servidor e cliente nas duas linguagens.
 - Conferir cinco avisos no streaming e salvar evidências.
-
