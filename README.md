@@ -41,14 +41,14 @@ Terminal 1:
 
 ```powershell
 cd java/grpc-central
-mvn compile exec:java -Dexec.mainClass=br.pucminas.labdamd.central.ServidorCentral
+mvn compile exec:java '-Dexec.mainClass=br.pucminas.labdamd.central.ServidorCentral'
 ```
 
 Terminal 2:
 
 ```powershell
 cd java/grpc-central
-mvn compile exec:java -Dexec.mainClass=br.pucminas.labdamd.central.ClienteCentral
+mvn compile exec:java '-Dexec.mainClass=br.pucminas.labdamd.central.ClienteCentral'
 ```
 
 Digite um nome. O cliente chama `ConsultarHorario` e depois recebe cinco avisos via `AcompanharAvisos`.
